@@ -26,6 +26,21 @@ Ropedia W0 is an egocentric world foundation model that learns loco-manipulation
 </div>
 </div>
 
+<div class='paper-box paper-box--animated' style='--preview-height: 17rem'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ehle.webp' alt="EHLE hard-moment clips with reviewed egocentric hand annotations, such as one wearer hand, crossing hands, occlusion and gloves" width="960" height="600" loading="lazy" decoding="async"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[**arXiv 2026**] [Ego Hands' Last Exam](https://ropedia.github.io/EHLE/) \\
+Hui En Pang, Fangzhou Hong, Hanfei Zhao, Xinhao Ji, **Tianqi Liu**, Kairui Hu, Bo Zhou, Rui Qian, Zhaoxi Chen, Ziwei Liu. \\
+[[Project page]](https://ropedia.github.io/EHLE/)
+[[Paper]](https://arxiv.org/abs/2612.05796)
+[[Code]](https://github.com/Ropedia/EHLE)
+[[Dataset]](https://huggingface.co/datasets/ropedia-ai/EHLE)
+
+EHLE is a stress test for full egocentric hand-annotation systems: 3,600 human-reviewed stereo clips across 13 hard conditions. Systems must find the camera wearer's hands on the full frame and get ownership, left/right side and temporal consistency right.
+
+</div>
+</div>
+
 <div class='paper-box paper-box--animated' style='--preview-height: 17rem'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/donic.webp' alt="DONIC dexterous bimanual tracking across diverse objects and human demonstrations" width="960" height="540" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -60,7 +75,7 @@ NEO-VLA is an encoder-free vision-language-action framework that jointly process
 <div class='paper-box-text' markdown="1">
 
 [**arXiv 2026**] [Has GPT-6-Astra Achieved Embodied Intelligence?](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence) \\
-SenseNova Joint Research Team · **Tianqi Liu** (core contributor). \\
+SenseNova Joint Research Team. \\
 [[Project page]](https://sensenova.ai/has-gpt-6-astra-achieved-embodied-intelligence)
 [[Paper]](https://arxiv.org/abs/2610.22471)
 [[Code]](https://github.com/OpenSenseNova/SenseNova-RoboRSI)
