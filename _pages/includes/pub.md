@@ -10,10 +10,10 @@
 
 (\* denotes equal contribution.)
 
-<div class='paper-box paper-box--animated' style='--preview-height: 17rem' data-selected><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/ropedia-w0-predictions.webp' alt="Ropedia W0 world-model predictions across robot arms and dexterous humanoids" width="960" height="588" loading="lazy" decoding="async"></div></div>
+<div class='paper-box paper-box--animated' style='--preview-height: 17rem' data-selected><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/ropedia-w0-predictions.webp' alt="Ropedia W0 world-model predictions across robot arms and dexterous humanoids" width="960" height="588" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**arXiv 2026**] [Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience](https://ropedia.github.io/ropedia-w0/) \\
+[**ICLR 2027**] [Ropedia W0: Scaling Loco-Manipulation World Models across Embodiments with Human Experience](https://ropedia.github.io/ropedia-w0/) \\
 **Tianqi Liu\***, Hanfei Zhao\*, Qifeng Liang\*, Hui En Pang, Jiarui Xu, Sayang Mu, Penghao Qiu, YingSheng Zhang, Jun Wang, Ziang Cao, Mingze Sun, Yukang Cao, Fangzhou Hong, Zhaoxi Chen, Ziwei Liu. \\
 [[Project page]](https://ropedia.github.io/ropedia-w0/)
 [[Paper]](https://arxiv.org/abs/2610.26855)
@@ -85,10 +85,10 @@ We evaluate GPT-6-Astra across 12 embodied benchmarks and 8 real-world robot con
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='images/Kinema4D.webp' alt="Kinema4D research overview" width="960" height="490" loading="lazy" decoding="async"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='images/Kinema4D.webp' alt="Kinema4D research overview" width="960" height="490" loading="lazy" decoding="async"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[**arXiv 2026**] [Kinema4D: Kinematic 4D World Modeling for Spatiotemporal Embodied Simulation](https://mutianxu.github.io/Kinema4D-project-page/) \\
+[**ICLR 2027**] [Kinema4D: Kinematic 4D World Modeling for Spatiotemporal Embodied Simulation](https://mutianxu.github.io/Kinema4D-project-page/) \\
 Mutian Xu, Tianbao Zhang, **Tianqi Liu**, Zhaoxi Chen, Xiaoguang Han, Ziwei Liu. \\
 [[Project page]](https://mutianxu.github.io/Kinema4D-project-page/)
 [[Paper]](https://arxiv.org/abs/2603.16669)

@@ -2,6 +2,7 @@
 {: id="-news"}
 <div class="news-scroll" role="region" aria-label="News updates" tabindex="0" markdown="1">
 
+- *2026-12* : 🎉🎉 [Ropedia W0](https://ropedia.github.io/ropedia-w0/) and [Kinema4D](https://mutianxu.github.io/Kinema4D-project-page/) are accepted to **ICLR 2027**.
 - *2026-12* : 🎉🎉 [EHLE](https://ropedia.github.io/EHLE/) is released.
 - *2026-11* : 🎉🎉 [NEO-VLA](https://weichenfan.github.io/NEO-VLA-Page/) is released.
 - *2026-10* : 🎉🎉 [ArtHOI](https://arthoi.github.io/) is accepted by **IEEE TPAMI**.
